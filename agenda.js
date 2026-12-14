@@ -61,7 +61,9 @@ async function loadDay(){
   const rows=(Array.isArray(data.events)?data.events:[]).filter(x=>sourceDate(x.start)===iso&&official(x.url)).sort((a,b)=>a.start.localeCompare(b.start));
   for (const e of rows){
    const label=e.live&&age<30*60000?'En directo según RTVE':Date.parse(e.start)>Date.now()?'Programado':'Consultar emisión';
-   rtve.append(row(e,[link('Ver en RTVE Play ↗',official(e.url))],label,e.account?'Puede pedir iniciar sesión':''));
+   const isChannel=new URL(e.url).pathname.endsWith('/tdp/');
+   const display=isChannel?{...e,title:'Teledeporte en directo',category:'Señal del canal · La programación puede cambiar'}:e;
+   rtve.append(row(display,[link('Ver en RTVE Play ↗',official(e.url))],isChannel?'Canal en directo':label,e.account?'Puede pedir iniciar sesión':''));
   }
   rtveStatus.textContent=rows.length?(age>4*3600000?'Listado de RTVE sin actualización reciente.':''):'No hay emisiones de RTVE en la agenda para este día.';
  }).catch(()=>{if(stamp===sequence)rtveStatus.textContent='No se pudo cargar la agenda de RTVE. Consulta su web oficial.';});
