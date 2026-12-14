@@ -3,9 +3,13 @@ const v=document.querySelector('#video'), status=document.querySelector('#status
 let engine, expiry, attempt=0, failed=false;
 const report=(message,error=false)=>{status.textContent=message; status.toggleAttribute('data-error',error)};
 function stop(){if(engine){engine.destroy();engine=undefined}v.pause();v.removeAttribute('src');v.load()}
-function play(url, demo=false){
- const run=++attempt; clearTimeout(expiry); stop(); failed=false;
- title.textContent=demo?'Señal de prueba':'Tu enlace HLS';
+function play(url, demo=false, channel=null){
+ const run=++attempt; clearTimeout(expiry); v.onerror=null; stop(); failed=false;
+ title.textContent=channel?.name??(demo?'Señal de prueba':'Tu enlace HLS');
+ document.querySelectorAll('[data-channel]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.channel===channel?.id)));
+ const official=document.querySelector('#official');
+ official.hidden=!channel;
+ if(channel)official.href=channel.site;else official.removeAttribute('href');
  report('Cargando vídeo…');
  const fail=()=>{if(run!==attempt||failed)return;failed=true;clearTimeout(expiry);report(demo?'La prueba no pudo cargarse. Pulsa de nuevo para reintentar.':'No se pudo reproducir. Comprueba que el enlace siga activo y admita reproducción en este navegador.',true)};
  const start=()=>v.play().catch(e=>{if(run!==attempt||failed)return;if(e.name==='NotAllowedError'){clearTimeout(expiry);report('Pulsa ▶ dentro del vídeo para iniciar la reproducción.')}else if(e.name!=='AbortError')fail()});
@@ -27,3 +31,12 @@ document.querySelector('#source-form').onsubmit=e=>{
  try{url=new URL(field.value.trim());if(url.protocol!=='https:'||url.username||url.password)throw Error()}catch{field.focus();report('Introduce un enlace HTTPS válido, sin credenciales en la dirección.',true);return}
  play(url.href);
 };
+const channels = {
+ rtve:{id:'rtve',name:'Canal 24 Horas',url:'https://ztnr.rtve.es/ztnr/1694255.m3u8',site:'https://www.rtve.es/play/videos/directo/24h/'},
+ congreso:{id:'congreso',name:'Canal Parlamento',url:'https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/master.m3u8',site:'https://www.congreso.es/es/actualidad/canal-parlamento'},
+ bondia:{id:'bondia',name:'Bon Dia TV',url:'https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/master.m3u8',site:'https://www.3cat.cat/bondiatv/'}
+};
+document.querySelectorAll('[data-channel]').forEach(button=>{
+ const channel=channels[button.dataset.channel];
+ if(channel)button.onclick=()=>play(channel.url,false,channel);
+});

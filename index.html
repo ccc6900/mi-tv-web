@@ -1,14 +1,19 @@
 <!doctype html>
 <html lang="es">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#10141e"><title>MiTV Web · Reproductor</title><link rel="stylesheet" href="estilo.css"><script defer src="vendor/hls.min.js"></script><script defer src="app.js"></script></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#10141e"><title>MiTV Web · Reproductor</title><link rel="stylesheet" href="estilo.css?v=2"><script defer src="vendor/hls.min.js"></script><script defer src="app.js?v=2"></script></head>
 <body>
-<header><div class="brand"><span class="mark" aria-hidden="true">▶</span> MiTV Web</div><span class="chip">VERSIÓN DE PRUEBA</span></header>
+<header><div class="brand"><span class="mark" aria-hidden="true">▶</span> MiTV Web</div><span class="chip">TV EN DIRECTO</span></header>
 <main>
-<section class="intro"><p class="eyebrow">TU REPRODUCTOR EN EL NAVEGADOR</p><h1>Enciende la pantalla.</h1><p>Prueba el vídeo aquí, sin instalar nada.</p></section>
+<section class="intro"><p class="eyebrow">TU REPRODUCTOR EN EL NAVEGADOR</p><h1>Televisión en directo.</h1><p>Elige un canal y empieza a verlo sin instalar nada.</p></section>
 <div class="layout">
-<section class="screen" aria-labelledby="player-title"><video id="video" controls playsinline preload="none" poster="pantalla.svg" aria-label="Reproductor de vídeo"></video><div class="screeninfo"><h2 id="player-title">Señal de prueba</h2><p id="status" role="status" aria-live="polite">Pulsa «Reproducir prueba» para empezar.</p></div></section>
-<aside aria-labelledby="sources"><h2 id="sources">Elige una fuente</h2>
-<div class="demo"><span class="eyebrow">01 / DEMOSTRACIÓN</span><p>Clip de prueba con imagen y sonido.</p><button id="demo" type="button">▶ &nbsp; Reproducir prueba</button></div>
+<section class="screen" aria-labelledby="player-title"><video id="video" controls playsinline preload="none" poster="pantalla.svg" aria-label="Reproductor de vídeo"></video><div class="screeninfo"><h2 id="player-title">Señal de prueba</h2><p id="status" role="status" aria-live="polite">Elige un canal o pulsa «Reproducir prueba».</p><a id="official" class="official" hidden target="_blank" rel="noopener noreferrer">Abrir en la web oficial ↗</a></div></section>
+<aside aria-labelledby="sources"><h2 id="sources">Canales públicos</h2>
+<div class="channels" role="group" aria-label="Canales públicos">
+<button class="channel" type="button" data-channel="rtve" aria-pressed="false"><span aria-hidden="true" class="channel-number">01</span><span>Canal 24 Horas<small>RTVE · Noticias</small></span><span class="channel-play" aria-hidden="true">▶</span></button>
+<button class="channel" type="button" data-channel="congreso" aria-pressed="false"><span aria-hidden="true" class="channel-number">02</span><span>Canal Parlamento<small>Congreso de los Diputados</small></span><span class="channel-play" aria-hidden="true">▶</span></button>
+<button class="channel" type="button" data-channel="bondia" aria-pressed="false"><span aria-hidden="true" class="channel-number">03</span><span>Bon Dia TV<small>Cultura · En catalán</small></span><span class="channel-play" aria-hidden="true">▶</span></button>
+</div>
+<div class="demo"><span class="eyebrow">SEÑAL DE PRUEBA</span><p>Clip de prueba con imagen y sonido.</p><button id="demo" type="button">▶ &nbsp; Reproducir prueba</button></div>
 <form id="source-form"><label for="stream">Tu enlace de vídeo HLS</label><p class="hint" id="hint">Usa un enlace HTTPS autorizado, normalmente terminado en .m3u8.</p><input id="stream" type="url" required inputmode="url" autocapitalize="off" spellcheck="false" aria-describedby="hint" placeholder="https://ejemplo.com/video.m3u8"><button type="submit" class="secondary">Reproducir enlace</button></form>
 </aside>
 </div>
