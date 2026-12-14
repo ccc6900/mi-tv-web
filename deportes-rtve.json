@@ -1,0 +1,87 @@
+{
+  "source": "https://www.rtve.es/play/videos/directo/deportes/",
+  "updated": "2026-12-14T08:18:16+00:00",
+  "events": [
+    {
+      "start": "2026-12-14T07:30:00+01:00",
+      "id": "1712295",
+      "live": true,
+      "account": true,
+      "title": "BALONCESTO BSR SUPERLIGA J7 EXTREMADURA-",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/tdp/",
+      "category": "Teledeporte"
+    },
+    {
+      "start": "2026-12-14T17:25:00+01:00",
+      "id": "6712453",
+      "live": false,
+      "account": true,
+      "category": "BALONMANO",
+      "title": "España - Noruega",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/balonmano-campeonato-europa-espana/"
+    },
+    {
+      "start": "2026-12-15T14:55:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "BALONMANO",
+      "title": "España - Rumanía",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/balonmano-campeonato-europa-femenino-espana-rumania-desde-rumania/92479/"
+    },
+    {
+      "start": "2026-12-15T18:55:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "FÚTBOL SALA",
+      "title": "España - Portugal",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/futbol-sala-espana-portugal-amistoso/"
+    },
+    {
+      "start": "2026-12-15T19:55:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "BALONCESTO",
+      "title": "Pallacanestro Reggiana - Unicaja",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/baloncesto-pallacanestro-reggiana-malaga-champions/"
+    },
+    {
+      "start": "2026-12-15T20:55:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "FÚTBOL",
+      "title": "Real Zaragoza - FC Barcelona",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/futbol-real-zaragoza-barcelona-copa-rey/"
+    },
+    {
+      "start": "2026-12-16T18:55:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "FÚTBOL SALA",
+      "title": "España - Portugal",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/futbol-sala-espana-portugal-femenino-amistoso/"
+    },
+    {
+      "start": "2026-12-16T19:55:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "BALONCESTO",
+      "title": "Telekom Baskets Bonn - Asisa Joventut",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/baloncesto-bonn-asisa-joventut-champions/"
+    },
+    {
+      "start": "2026-12-16T20:25:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "WATERPOLO",
+      "title": "Havk Mladost - Zodiac CNAB",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/waterpolo-champions-league-mladost-cnab-16-diciembre/"
+    }
+  ]
+}

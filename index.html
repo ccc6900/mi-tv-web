@@ -1,11 +1,18 @@
 <!doctype html>
 <html lang="es">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#10141e"><title>MiTV Web · Reproductor</title><link rel="stylesheet" href="estilo.css?v=2"><script defer src="vendor/hls.min.js"></script><script defer src="app.js?v=2"></script></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#10141e"><title>MiTV Web · Reproductor</title><link rel="stylesheet" href="estilo.css?v=3"><script defer src="vendor/hls.min.js"></script><script defer src="app.js?v=2"></script><script defer src="agenda.js?v=1"></script></head>
 <body>
 <header><div class="brand"><span class="mark" aria-hidden="true">▶</span> MiTV Web</div><span class="chip">TV EN DIRECTO</span></header>
 <main>
-<section class="intro"><p class="eyebrow">TU REPRODUCTOR EN EL NAVEGADOR</p><h1>Televisión en directo.</h1><p>Elige un canal y empieza a verlo sin instalar nada.</p></section>
-<div class="layout">
+<section class="intro"><p class="eyebrow">TU REPRODUCTOR EN EL NAVEGADOR</p><h1>Deportes y televisión en directo.</h1><p>Consulta los eventos de hoy o salta a los canales de siempre.</p></section>
+<nav class="quick-links" aria-label="Secciones"><a href="#agenda">Agenda deportiva</a><a href="#television">Canales de TV</a></nav>
+<section id="agenda" class="agenda" aria-labelledby="sports-title">
+<div class="agenda-head"><div><p class="eyebrow">PROGRAMACIÓN</p><h2 id="sports-title">Eventos deportivos</h2><p id="agenda-date"></p></div><div class="days" role="group" aria-label="Día de la agenda"><button type="button" data-day-offset="0" aria-pressed="true">Hoy</button><button type="button" data-day-offset="1" aria-pressed="false">Mañana</button></div></div>
+<div class="agenda-grid">
+<section class="agenda-panel" aria-labelledby="rtve-title"><h3 id="rtve-title">Emisiones de RTVE Play</h3><p class="agenda-note">Enlaces oficiales a cada emisión.</p><p id="rtve-status" role="status">Cargando emisiones…</p><ul id="rtve-events" class="matches"></ul><a href="https://www.rtve.es/play/videos/directo/deportes/" target="_blank" rel="noopener noreferrer" class="official">Consultar todos los directos de RTVE ↗</a></section>
+<section class="agenda-panel" aria-labelledby="guide-title"><h3 id="guide-title">Más eventos</h3><label class="filter"><input type="checkbox" id="only-spain"> Solo con emisión indicada en España</label><p id="guide-status" role="status">Cargando programación…</p><ul id="guide-events" class="matches"></ul></section>
+</div></section>
+<div class="layout" id="television">
 <section class="screen" aria-labelledby="player-title"><video id="video" controls playsinline preload="none" poster="pantalla.svg" aria-label="Reproductor de vídeo"></video><div class="screeninfo"><h2 id="player-title">Señal de prueba</h2><p id="status" role="status" aria-live="polite">Elige un canal o pulsa «Reproducir prueba».</p><a id="official" class="official" hidden target="_blank" rel="noopener noreferrer">Abrir en la web oficial ↗</a></div></section>
 <aside aria-labelledby="sources"><h2 id="sources">Canales públicos</h2>
 <div class="channels" role="group" aria-label="Canales públicos">
