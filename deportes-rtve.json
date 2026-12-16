@@ -1,13 +1,13 @@
 {
   "source": "https://www.rtve.es/play/videos/directo/deportes/",
-  "updated": "2026-12-16T02:58:42+00:00",
+  "updated": "2026-12-16T14:31:53+00:00",
   "events": [
     {
-      "start": "2026-12-16T03:40:00+01:00",
+      "start": "2026-12-16T15:30:00+01:00",
       "id": "1712295",
       "live": true,
       "account": true,
-      "title": "BALONMANO CTO EUROPA FEM ESPAÑA - RUMANI",
+      "title": "FUTBOL COPA REY 1/16 RESUMEN ZAMORA - BE",
       "url": "https://www.rtve.es/play/videos/directo/deportes/tdp/",
       "category": "Teledeporte"
     },
@@ -94,7 +94,7 @@
     },
     {
       "start": "2026-12-17T17:55:00+01:00",
-      "id": "",
+      "id": "6712432",
       "live": false,
       "account": true,
       "category": "HOCKEY HIERBA",
@@ -103,7 +103,7 @@
     },
     {
       "start": "2026-12-17T20:25:00+01:00",
-      "id": "",
+      "id": "6712432",
       "live": false,
       "account": true,
       "category": "HOCKEY HIERBA",
@@ -112,7 +112,7 @@
     },
     {
       "start": "2026-12-18T09:55:00+01:00",
-      "id": "",
+      "id": "6712432",
       "live": false,
       "account": true,
       "category": "TENIS SILLA RUEDAS",
@@ -121,7 +121,7 @@
     },
     {
       "start": "2026-12-18T12:55:00+01:00",
-      "id": "",
+      "id": "6712431",
       "live": false,
       "account": true,
       "category": "FÚTBOL",
@@ -130,7 +130,7 @@
     },
     {
       "start": "2026-12-18T15:55:00+01:00",
-      "id": "",
+      "id": "6712431",
       "live": false,
       "account": true,
       "category": "BALONCESTO",
@@ -139,7 +139,7 @@
     },
     {
       "start": "2026-12-18T19:46:00+01:00",
-      "id": "",
+      "id": "6712453",
       "live": false,
       "account": true,
       "category": "NATACIÓN",
@@ -163,6 +163,15 @@
       "category": "TENIS SILLA RUEDAS",
       "title": "Campeonato de España",
       "url": "https://www.rtve.es/play/videos/directo/deportes/tenis-silla-ruedas-campeonato-espana-final-19-diciembre/"
+    },
+    {
+      "start": "2026-12-19T11:15:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "KÁRATE",
+      "title": "Liga Iberdrola",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/karate-liga-iberdrola-20-diciembre/"
     },
     {
       "start": "2026-12-19T11:48:00+01:00",
@@ -219,24 +228,6 @@
       "url": "https://www.rtve.es/play/videos/directo/deportes/voleibol-liga-iberdrola-emeve-sayre-19-diciembre/"
     },
     {
-      "start": "2026-12-19T17:00:00+01:00",
-      "id": "",
-      "live": false,
-      "account": true,
-      "category": "KARATE",
-      "title": "Liga Nacional Masculina",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/karate-liga-nacional-masculina-19-diciembre/"
-    },
-    {
-      "start": "2026-12-19T17:00:00+01:00",
-      "id": "",
-      "live": false,
-      "account": true,
-      "category": "BALONCESTO",
-      "title": "Casademont Zaragoza - Baxi Ferrol",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/baloncesto-casademont-zaragoza-baxi-ferrol-liga-femenina-endesa/"
-    },
-    {
       "start": "2026-12-19T18:00:00+01:00",
       "id": "",
       "live": false,
@@ -262,6 +253,15 @@
       "category": "NATACIÓN",
       "title": "Sesión matinal",
       "url": "https://www.rtve.es/play/videos/directo/deportes/natacion-copa-espana-clubes-20-diciembre/"
+    },
+    {
+      "start": "2026-12-20T11:15:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "KÁRATE",
+      "title": "Liga Nacional Masculina",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/karate-liga-nacional-masculina-19-diciembre/"
     },
     {
       "start": "2026-12-20T11:40:00+01:00",
@@ -298,15 +298,6 @@
       "category": "BALONMANO",
       "title": "Partido por el 3º puesto",
       "url": "https://www.rtve.es/play/videos/directo/deportes/balonmano-europeo-femenino-tercer-puesto-20-diciembre/"
-    },
-    {
-      "start": "2026-12-20T17:00:00+01:00",
-      "id": "",
-      "live": false,
-      "account": true,
-      "category": "KARATE",
-      "title": "Liga Iberdrola",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/karate-liga-iberdrola-20-diciembre/"
     },
     {
       "start": "2026-12-20T17:55:00+01:00",
