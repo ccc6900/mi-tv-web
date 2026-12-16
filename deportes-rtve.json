@@ -1,73 +1,19 @@
 {
   "source": "https://www.rtve.es/play/videos/directo/deportes/",
-  "updated": "2026-12-15T06:46:35+00:00",
+  "updated": "2026-12-16T02:58:42+00:00",
   "events": [
     {
-      "start": "2026-12-15T06:40:00+01:00",
+      "start": "2026-12-16T03:40:00+01:00",
       "id": "1712295",
       "live": true,
       "account": true,
-      "title": "VOLEIBOL SUPERLIGA MASC J10 MELILLA - CA",
+      "title": "BALONMANO CTO EUROPA FEM ESPAÑA - RUMANI",
       "url": "https://www.rtve.es/play/videos/directo/deportes/tdp/",
       "category": "Teledeporte"
     },
     {
-      "start": "2026-12-15T09:00:00+01:00",
-      "id": "6712432",
-      "live": false,
-      "account": true,
-      "category": "SQUASH",
-      "title": "España - India",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/squash-mundial-equipos-masculino-espana-india/"
-    },
-    {
-      "start": "2026-12-15T14:55:00+01:00",
-      "id": "6712453",
-      "live": false,
-      "account": true,
-      "category": "BALONMANO",
-      "title": "España - Rumanía",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/balonmano-campeonato-europa-femenino-espana-rumania-desde-rumania/92479/"
-    },
-    {
-      "start": "2026-12-15T18:45:00+01:00",
-      "id": "6982891",
-      "live": false,
-      "account": true,
-      "title": "Tablero Deportivo",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/tablero-deportivo-directo-copa-rey-15-diciembre/",
-      "category": "Teledeporte"
-    },
-    {
-      "start": "2026-12-15T18:55:00+01:00",
-      "id": "6712432",
-      "live": false,
-      "account": true,
-      "category": "FÚTBOL SALA",
-      "title": "España - Portugal",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/futbol-sala-espana-portugal-amistoso/"
-    },
-    {
-      "start": "2026-12-15T19:55:00+01:00",
-      "id": "6712453",
-      "live": false,
-      "account": true,
-      "category": "BALONCESTO",
-      "title": "Pallacanestro Reggiana - Unicaja",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/baloncesto-pallacanestro-reggiana-malaga-champions/"
-    },
-    {
-      "start": "2026-12-15T20:55:00+01:00",
-      "id": "6712402",
-      "live": false,
-      "account": true,
-      "category": "FÚTBOL",
-      "title": "Real Zaragoza - FC Barcelona",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/futbol-real-zaragoza-barcelona-copa-rey/"
-    },
-    {
       "start": "2026-12-16T16:55:00+01:00",
-      "id": "",
+      "id": "6712432",
       "live": false,
       "account": true,
       "category": "PREMIOS",
@@ -76,7 +22,7 @@
     },
     {
       "start": "2026-12-16T16:55:00+01:00",
-      "id": "",
+      "id": "6712407",
       "live": false,
       "account": true,
       "category": "HOCKEY HIERBA",
@@ -84,8 +30,17 @@
       "url": "https://www.rtve.es/play/videos/directo/deportes/hockey-hierba-pro-league-espana-paises-bajos-femenino/"
     },
     {
+      "start": "2026-12-16T18:45:00+01:00",
+      "id": "6982891",
+      "live": false,
+      "account": true,
+      "title": "Tablero Deportivo",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/tablero-deportivo-copa-rey-directo-16-diciembre/",
+      "category": "Teledeporte"
+    },
+    {
       "start": "2026-12-16T18:55:00+01:00",
-      "id": "",
+      "id": "6712402",
       "live": false,
       "account": true,
       "category": "FÚTBOL SALA",
@@ -94,7 +49,7 @@
     },
     {
       "start": "2026-12-16T19:25:00+01:00",
-      "id": "",
+      "id": "6712407",
       "live": false,
       "account": true,
       "category": "HOCKEY HIERBA",
@@ -112,7 +67,7 @@
     },
     {
       "start": "2026-12-16T19:55:00+01:00",
-      "id": "",
+      "id": "6712410",
       "live": false,
       "account": true,
       "category": "BALONCESTO",
@@ -121,7 +76,7 @@
     },
     {
       "start": "2026-12-16T20:25:00+01:00",
-      "id": "",
+      "id": "6712453",
       "live": false,
       "account": true,
       "category": "WATERPOLO",
@@ -130,7 +85,7 @@
     },
     {
       "start": "2026-12-16T20:55:00+01:00",
-      "id": "",
+      "id": "6712431",
       "live": false,
       "account": true,
       "category": "FÚTBOL",
@@ -228,6 +183,15 @@
       "url": "https://www.rtve.es/play/videos/directo/deportes/hockey-patines-ok-liga-iberdrola-fraga-telecable/"
     },
     {
+      "start": "2026-12-19T13:25:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "CICLOCROSS",
+      "title": "Copa del Mundo",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/ciclocross-copa-mundo-19-diciembre/"
+    },
+    {
       "start": "2026-12-19T15:50:00+01:00",
       "id": "",
       "live": false,
@@ -246,6 +210,33 @@
       "url": "https://www.rtve.es/play/videos/directo/deportes/hockey-hierba-pro-league-femenino-espana-alemania/"
     },
     {
+      "start": "2026-12-19T16:55:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "VOLEIBOL",
+      "title": "Arenal Emevé - CV Sayre CC La Ballena",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/voleibol-liga-iberdrola-emeve-sayre-19-diciembre/"
+    },
+    {
+      "start": "2026-12-19T17:00:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "KARATE",
+      "title": "Liga Nacional Masculina",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/karate-liga-nacional-masculina-19-diciembre/"
+    },
+    {
+      "start": "2026-12-19T17:00:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "BALONCESTO",
+      "title": "Casademont Zaragoza - Baxi Ferrol",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/baloncesto-casademont-zaragoza-baxi-ferrol-liga-femenina-endesa/"
+    },
+    {
       "start": "2026-12-19T18:00:00+01:00",
       "id": "",
       "live": false,
@@ -253,6 +244,105 @@
       "category": "NATACIÓN",
       "title": "Sesión vespertina",
       "url": "https://www.rtve.es/play/videos/directo/deportes/natacion-copa-espana-clubes-vespertina-19-diciembre/"
+    },
+    {
+      "start": "2026-12-19T18:25:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "FÚTBOL",
+      "title": "CD Argual - Real Madrid",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/futbol-copa-reina-argual-real-madrid/"
+    },
+    {
+      "start": "2026-12-20T10:00:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "NATACIÓN",
+      "title": "Sesión matinal",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/natacion-copa-espana-clubes-20-diciembre/"
+    },
+    {
+      "start": "2026-12-20T11:40:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "NATACIÓN",
+      "title": "Sesión matinal",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/natacion-copa-espana-clubes-20-diciembre/"
+    },
+    {
+      "start": "2026-12-20T12:25:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "CROSS",
+      "title": "Cross Internacional de Venta de Baños",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/cross-internacional-venta-banos-2026/"
+    },
+    {
+      "start": "2026-12-20T13:25:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "CICLOCROSS",
+      "title": "Copa del Mundo",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/ciclocross-copa-mundo-20-diciembre/"
+    },
+    {
+      "start": "2026-12-20T15:10:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "BALONMANO",
+      "title": "Partido por el 3º puesto",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/balonmano-europeo-femenino-tercer-puesto-20-diciembre/"
+    },
+    {
+      "start": "2026-12-20T17:00:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "KARATE",
+      "title": "Liga Iberdrola",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/karate-liga-iberdrola-20-diciembre/"
+    },
+    {
+      "start": "2026-12-20T17:55:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "BALONMANO",
+      "title": "Final",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/balonmano-europeo-femenino-final-20-diciembre/"
+    },
+    {
+      "start": "2026-12-20T17:55:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "HOCKEY HIERBA",
+      "title": "España - Países Bajos",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/hockey-hierba-pro-league-espana-paises-bajos/"
+    },
+    {
+      "start": "2026-12-20T19:55:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "FÚTBOL",
+      "title": "Logroño United - FC Barcelona",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/futbol-logrono-united-barcelona-copa-reina/"
+    },
+    {
+      "start": "2026-12-20T20:25:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "HOCKEY HIERBA",
+      "title": "España - Países Bajos",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/hockey-hierba-espana-paises-bajos-20-diciembre/"
     }
   ]
 }
