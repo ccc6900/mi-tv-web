@@ -1,96 +1,15 @@
 {
   "source": "https://www.rtve.es/play/videos/directo/deportes/",
-  "updated": "2026-12-16T14:31:53+00:00",
+  "updated": "2026-12-16T22:39:32+00:00",
   "events": [
     {
-      "start": "2026-12-16T15:30:00+01:00",
+      "start": "2026-12-16T22:55:00+01:00",
       "id": "1712295",
       "live": true,
       "account": true,
-      "title": "FUTBOL COPA REY 1/16 RESUMEN ZAMORA - BE",
+      "title": "ESTUDIO ESTADIO 2026-2027 (2026)",
       "url": "https://www.rtve.es/play/videos/directo/deportes/tdp/",
       "category": "Teledeporte"
-    },
-    {
-      "start": "2026-12-16T16:55:00+01:00",
-      "id": "6712432",
-      "live": false,
-      "account": true,
-      "category": "PREMIOS",
-      "title": "Gala del Comité Olímpico Español. Alfombra Roja.",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/gala-del-comite-olimpico-espanol-alfombra-roja/91582/"
-    },
-    {
-      "start": "2026-12-16T16:55:00+01:00",
-      "id": "6712407",
-      "live": false,
-      "account": true,
-      "category": "HOCKEY HIERBA",
-      "title": "España - Países Bajos",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/hockey-hierba-pro-league-espana-paises-bajos-femenino/"
-    },
-    {
-      "start": "2026-12-16T18:45:00+01:00",
-      "id": "6982891",
-      "live": false,
-      "account": true,
-      "title": "Tablero Deportivo",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/tablero-deportivo-copa-rey-directo-16-diciembre/",
-      "category": "Teledeporte"
-    },
-    {
-      "start": "2026-12-16T18:55:00+01:00",
-      "id": "6712402",
-      "live": false,
-      "account": true,
-      "category": "FÚTBOL SALA",
-      "title": "España - Portugal",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/futbol-sala-espana-portugal-femenino-amistoso/"
-    },
-    {
-      "start": "2026-12-16T19:25:00+01:00",
-      "id": "6712407",
-      "live": false,
-      "account": true,
-      "category": "HOCKEY HIERBA",
-      "title": "España - Países Bajos",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/hockey-hierba-pro-league-espana-paises-bajos-masculino/"
-    },
-    {
-      "start": "2026-12-16T19:45:00+01:00",
-      "id": "6712432",
-      "live": false,
-      "account": true,
-      "category": "PREMIOS",
-      "title": "Gala del Comité Olímpico Español",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/gala-comite-olimpico-espanol-2026/"
-    },
-    {
-      "start": "2026-12-16T19:55:00+01:00",
-      "id": "6712410",
-      "live": false,
-      "account": true,
-      "category": "BALONCESTO",
-      "title": "Telekom Baskets Bonn - Asisa Joventut",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/baloncesto-bonn-asisa-joventut-champions/"
-    },
-    {
-      "start": "2026-12-16T20:25:00+01:00",
-      "id": "6712453",
-      "live": false,
-      "account": true,
-      "category": "WATERPOLO",
-      "title": "Havk Mladost - Zodiac CNAB",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/waterpolo-champions-league-mladost-cnab-16-diciembre/"
-    },
-    {
-      "start": "2026-12-16T20:55:00+01:00",
-      "id": "6712431",
-      "live": false,
-      "account": true,
-      "category": "FÚTBOL",
-      "title": "UE Sant Andreu - Valencia CF",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/futbol-copa-rey-dieciseisavos-16-diciembre/"
     },
     {
       "start": "2026-12-17T17:55:00+01:00",
@@ -148,7 +67,7 @@
     },
     {
       "start": "2026-12-19T10:00:00+01:00",
-      "id": "",
+      "id": "6712453",
       "live": false,
       "account": true,
       "category": "NATACIÓN",
@@ -157,7 +76,7 @@
     },
     {
       "start": "2026-12-19T11:00:00+01:00",
-      "id": "",
+      "id": "6712432",
       "live": false,
       "account": true,
       "category": "TENIS SILLA RUEDAS",
@@ -166,16 +85,16 @@
     },
     {
       "start": "2026-12-19T11:15:00+01:00",
-      "id": "",
+      "id": "6712407",
       "live": false,
       "account": true,
       "category": "KÁRATE",
-      "title": "Liga Iberdrola",
+      "title": "Liga Nacional femenina",
       "url": "https://www.rtve.es/play/videos/directo/deportes/karate-liga-iberdrola-20-diciembre/"
     },
     {
       "start": "2026-12-19T11:48:00+01:00",
-      "id": "",
+      "id": "6712453",
       "live": false,
       "account": true,
       "category": "NATACIÓN",
@@ -184,7 +103,7 @@
     },
     {
       "start": "2026-12-19T12:55:00+01:00",
-      "id": "",
+      "id": "6712453",
       "live": false,
       "account": true,
       "category": "HOCKEY PATINES",
@@ -193,7 +112,7 @@
     },
     {
       "start": "2026-12-19T13:25:00+01:00",
-      "id": "",
+      "id": "6712402",
       "live": false,
       "account": true,
       "category": "CICLOCROSS",
@@ -202,7 +121,7 @@
     },
     {
       "start": "2026-12-19T15:50:00+01:00",
-      "id": "",
+      "id": "6712432",
       "live": false,
       "account": true,
       "category": "BALONCESTO SILLA RUEDAS",
@@ -211,7 +130,7 @@
     },
     {
       "start": "2026-12-19T16:55:00+01:00",
-      "id": "",
+      "id": "6712432",
       "live": false,
       "account": true,
       "category": "HOCKEY HIERBA",
@@ -220,7 +139,7 @@
     },
     {
       "start": "2026-12-19T16:55:00+01:00",
-      "id": "",
+      "id": "6712453",
       "live": false,
       "account": true,
       "category": "VOLEIBOL",
@@ -229,7 +148,7 @@
     },
     {
       "start": "2026-12-19T18:00:00+01:00",
-      "id": "",
+      "id": "6712402",
       "live": false,
       "account": true,
       "category": "NATACIÓN",
@@ -238,7 +157,7 @@
     },
     {
       "start": "2026-12-19T18:25:00+01:00",
-      "id": "",
+      "id": "6712407",
       "live": false,
       "account": true,
       "category": "FÚTBOL",
@@ -247,7 +166,7 @@
     },
     {
       "start": "2026-12-20T10:00:00+01:00",
-      "id": "",
+      "id": "6712402",
       "live": false,
       "account": true,
       "category": "NATACIÓN",
@@ -256,16 +175,16 @@
     },
     {
       "start": "2026-12-20T11:15:00+01:00",
-      "id": "",
+      "id": "6712407",
       "live": false,
       "account": true,
       "category": "KÁRATE",
-      "title": "Liga Nacional Masculina",
+      "title": "Liga Nacional masculina",
       "url": "https://www.rtve.es/play/videos/directo/deportes/karate-liga-nacional-masculina-19-diciembre/"
     },
     {
       "start": "2026-12-20T11:40:00+01:00",
-      "id": "",
+      "id": "6712402",
       "live": false,
       "account": true,
       "category": "NATACIÓN",
@@ -274,7 +193,7 @@
     },
     {
       "start": "2026-12-20T12:25:00+01:00",
-      "id": "",
+      "id": "6712432",
       "live": false,
       "account": true,
       "category": "CROSS",
@@ -283,7 +202,7 @@
     },
     {
       "start": "2026-12-20T13:25:00+01:00",
-      "id": "",
+      "id": "6712453",
       "live": false,
       "account": true,
       "category": "CICLOCROSS",
@@ -292,7 +211,7 @@
     },
     {
       "start": "2026-12-20T15:10:00+01:00",
-      "id": "",
+      "id": "6712432",
       "live": false,
       "account": true,
       "category": "BALONMANO",
@@ -301,7 +220,7 @@
     },
     {
       "start": "2026-12-20T17:55:00+01:00",
-      "id": "",
+      "id": "6712453",
       "live": false,
       "account": true,
       "category": "BALONMANO",
@@ -310,7 +229,7 @@
     },
     {
       "start": "2026-12-20T17:55:00+01:00",
-      "id": "",
+      "id": "6712432",
       "live": false,
       "account": true,
       "category": "HOCKEY HIERBA",
@@ -319,7 +238,7 @@
     },
     {
       "start": "2026-12-20T19:55:00+01:00",
-      "id": "",
+      "id": "6712402",
       "live": false,
       "account": true,
       "category": "FÚTBOL",
@@ -328,7 +247,7 @@
     },
     {
       "start": "2026-12-20T20:25:00+01:00",
-      "id": "",
+      "id": "6712432",
       "live": false,
       "account": true,
       "category": "HOCKEY HIERBA",
