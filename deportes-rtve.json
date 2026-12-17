@@ -1,41 +1,23 @@
 {
   "source": "https://www.rtve.es/play/videos/directo/deportes/",
-  "updated": "2026-12-17T17:14:31+00:00",
+  "updated": "2026-12-17T21:20:47+00:00",
   "events": [
-    {
-      "start": "2026-12-17T17:55:00+01:00",
-      "id": "1712295",
-      "live": true,
-      "account": true,
-      "title": "HOCKEY HIERBA ACONT FED ESPAÑOLA 2026 TR",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/tdp/",
-      "category": "Teledeporte"
-    },
-    {
-      "start": "2026-12-17T17:59:00+01:00",
-      "id": "6712432",
-      "live": true,
-      "account": true,
-      "category": "HOCKEY HIERBA",
-      "title": "España - Bélgica",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/hockey-hierba-pro-league-espana-belgica-femenino/"
-    },
-    {
-      "start": "2026-12-17T20:25:00+01:00",
-      "id": "6712432",
-      "live": false,
-      "account": true,
-      "category": "HOCKEY HIERBA",
-      "title": "España - Bélgica",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/hockey-hierba-pro-league-espana-belgica-masculino/"
-    },
     {
       "start": "2026-12-17T20:30:00+01:00",
       "id": "6982891",
-      "live": false,
+      "live": true,
       "account": true,
       "title": "Tablero Deportivo",
       "url": "https://www.rtve.es/play/videos/directo/deportes/tablero-deportivo-copa-rey-directo-17-diciembre/",
+      "category": "Teledeporte"
+    },
+    {
+      "start": "2026-12-17T22:15:00+01:00",
+      "id": "1712295",
+      "live": true,
+      "account": true,
+      "title": "VARIOS TDP 2026",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/tdp/",
       "category": "Teledeporte"
     },
     {
