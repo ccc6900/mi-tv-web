@@ -1,51 +1,24 @@
 {
   "source": "https://www.rtve.es/play/videos/directo/deportes/",
-  "updated": "2026-12-18T15:49:54+00:00",
+  "updated": "2026-12-18T20:35:24+00:00",
   "events": [
     {
-      "start": "2026-12-18T15:55:00+01:00",
-      "id": "1712295",
-      "live": true,
-      "account": true,
-      "title": "BALONCESTO LIGA U J14 BARÇA ATLETIC - ZA",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/tdp/",
-      "category": "Teledeporte"
-    },
-    {
-      "start": "2026-12-18T15:55:00+01:00",
-      "id": "6712431",
-      "live": true,
-      "account": true,
-      "category": "BALONCESTO",
-      "title": "Barça Atlètic - Casademont Zaragoza",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/baloncesto-liga-u22-18-diciembre/"
-    },
-    {
-      "start": "2026-12-18T17:40:00+01:00",
+      "start": "2026-12-18T20:15:00+01:00",
       "id": "6712432",
-      "live": false,
-      "account": true,
-      "category": "BALONMANO",
-      "title": "Hungría - Alemania",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/balonmano-campeonato-europa-femenino-1-semifinal-18-diciembre/"
-    },
-    {
-      "start": "2026-12-18T19:46:00+01:00",
-      "id": "6712453",
-      "live": false,
-      "account": true,
-      "category": "NATACIÓN",
-      "title": "XXXVI Copa de España de Clubes División de Honor",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/natacion-copa-espana-clubes-division-honor-18-diciembre/"
-    },
-    {
-      "start": "2026-12-18T20:25:00+01:00",
-      "id": "6712432",
-      "live": false,
+      "live": true,
       "account": true,
       "category": "BALONMANO",
       "title": "Noruega - Francia",
       "url": "https://www.rtve.es/play/videos/directo/deportes/balonmano-campeonato-europa-femenino-2-semifinal-18-diciembre/"
+    },
+    {
+      "start": "2026-12-18T20:25:00+01:00",
+      "id": "1712295",
+      "live": true,
+      "account": true,
+      "title": "BALONMANO CTO EUROPA FEMENINO 2A SEMIFIN",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/tdp/",
+      "category": "Teledeporte"
     },
     {
       "start": "2026-12-19T10:00:00+01:00",
