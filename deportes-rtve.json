@@ -1,22 +1,13 @@
 {
   "source": "https://www.rtve.es/play/videos/directo/deportes/",
-  "updated": "2026-12-17T21:20:47+00:00",
+  "updated": "2026-12-18T01:31:44+00:00",
   "events": [
     {
-      "start": "2026-12-17T20:30:00+01:00",
-      "id": "6982891",
-      "live": true,
-      "account": true,
-      "title": "Tablero Deportivo",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/tablero-deportivo-copa-rey-directo-17-diciembre/",
-      "category": "Teledeporte"
-    },
-    {
-      "start": "2026-12-17T22:15:00+01:00",
+      "start": "2026-12-18T01:45:00+01:00",
       "id": "1712295",
       "live": true,
       "account": true,
-      "title": "VARIOS TDP 2026",
+      "title": "BALONCESTO CHAMPIONS LEAGUE 26/27",
       "url": "https://www.rtve.es/play/videos/directo/deportes/tdp/",
       "category": "Teledeporte"
     },
