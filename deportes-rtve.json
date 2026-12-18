@@ -1,38 +1,20 @@
 {
   "source": "https://www.rtve.es/play/videos/directo/deportes/",
-  "updated": "2026-12-18T08:24:39+00:00",
+  "updated": "2026-12-18T15:49:54+00:00",
   "events": [
     {
-      "start": "2026-12-18T09:15:00+01:00",
+      "start": "2026-12-18T15:55:00+01:00",
       "id": "1712295",
       "live": true,
       "account": true,
-      "title": "ATLETISMO CROSS ANIVERSARIO PATRIMONIO M",
+      "title": "BALONCESTO LIGA U J14 BARÇA ATLETIC - ZA",
       "url": "https://www.rtve.es/play/videos/directo/deportes/tdp/",
       "category": "Teledeporte"
     },
     {
-      "start": "2026-12-18T09:55:00+01:00",
-      "id": "6712432",
-      "live": false,
-      "account": true,
-      "category": "TENIS SILLA RUEDAS",
-      "title": "Campeonato de España",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/tenis-silla-ruedas-campeonato-espana-semifinales-18-diciembre/"
-    },
-    {
-      "start": "2026-12-18T12:55:00+01:00",
-      "id": "6712431",
-      "live": false,
-      "account": true,
-      "category": "FÚTBOL",
-      "title": "Sorteo Copa del Rey",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/futbol-sorteo-copa-rey-18-diciembre/"
-    },
-    {
       "start": "2026-12-18T15:55:00+01:00",
       "id": "6712431",
-      "live": false,
+      "live": true,
       "account": true,
       "category": "BALONCESTO",
       "title": "Barça Atlètic - Casademont Zaragoza",
@@ -130,7 +112,7 @@
     },
     {
       "start": "2026-12-19T15:50:00+01:00",
-      "id": "6712432",
+      "id": "6712410",
       "live": false,
       "account": true,
       "category": "BALONCESTO SILLA RUEDAS",
@@ -291,15 +273,6 @@
       "url": "https://www.rtve.es/play/videos/directo/deportes/hockey-hierba-espana-belgica-pro-league-masculina/"
     },
     {
-      "start": "2026-12-22T19:55:00+01:00",
-      "id": "",
-      "live": false,
-      "account": true,
-      "category": "BALONCESTO",
-      "title": "Surne Bilbao - Igokea M:tel",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/baloncesto-bilbao-igokea-basketball-champions-league/"
-    },
-    {
       "start": "2026-12-22T20:40:00+01:00",
       "id": "",
       "live": false,
@@ -307,6 +280,24 @@
       "category": "BALONCESTO",
       "title": "Valencia Basket - Hozono Global Jairis",
       "url": "https://www.rtve.es/play/videos/directo/deportes/baloncesto-valencia-jairis-liga-femenina-endesa/"
+    },
+    {
+      "start": "2026-12-23T17:40:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "BALONCESTO",
+      "title": "BNI Penlink Herzliya - Asisa Joventut",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/baloncesto-herzliya-joventut-basketball-champions-league/"
+    },
+    {
+      "start": "2026-12-23T20:25:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "BALONCESTO",
+      "title": "Unicaja - BC Juventus Utena",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/baloncesto-unicaja-malaga-juventus-utena-champions-league/"
     },
     {
       "start": "2026-12-26T13:25:00+01:00",
