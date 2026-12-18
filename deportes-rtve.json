@@ -1,13 +1,13 @@
 {
   "source": "https://www.rtve.es/play/videos/directo/deportes/",
-  "updated": "2026-12-18T01:31:44+00:00",
+  "updated": "2026-12-18T08:24:39+00:00",
   "events": [
     {
-      "start": "2026-12-18T01:45:00+01:00",
+      "start": "2026-12-18T09:15:00+01:00",
       "id": "1712295",
       "live": true,
       "account": true,
-      "title": "BALONCESTO CHAMPIONS LEAGUE 26/27",
+      "title": "ATLETISMO CROSS ANIVERSARIO PATRIMONIO M",
       "url": "https://www.rtve.es/play/videos/directo/deportes/tdp/",
       "category": "Teledeporte"
     },
@@ -118,6 +118,15 @@
       "category": "CICLOCROSS",
       "title": "Copa del Mundo",
       "url": "https://www.rtve.es/play/videos/directo/deportes/ciclocross-copa-mundo-19-diciembre/"
+    },
+    {
+      "start": "2026-12-19T14:10:00+01:00",
+      "id": "6982891",
+      "live": false,
+      "account": true,
+      "title": "Tablero Deportivo",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/tablero-deportivo-directo-19-diciembre/",
+      "category": "Teledeporte"
     },
     {
       "start": "2026-12-19T15:50:00+01:00",
@@ -262,6 +271,69 @@
       "category": "HOCKEY HIERBA",
       "title": "España - Países Bajos",
       "url": "https://www.rtve.es/play/videos/directo/deportes/hockey-hierba-espana-paises-bajos-20-diciembre/"
+    },
+    {
+      "start": "2026-12-22T13:55:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "HOCKEY HIERBA",
+      "title": "España - Bélgica",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/hockey-hierba-espana-belgica-pro-league-femenina/"
+    },
+    {
+      "start": "2026-12-22T16:25:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "HOCKEY HIERBA",
+      "title": "España - Bélgica",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/hockey-hierba-espana-belgica-pro-league-masculina/"
+    },
+    {
+      "start": "2026-12-22T19:55:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "BALONCESTO",
+      "title": "Surne Bilbao - Igokea M:tel",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/baloncesto-bilbao-igokea-basketball-champions-league/"
+    },
+    {
+      "start": "2026-12-22T20:40:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "BALONCESTO",
+      "title": "Valencia Basket - Hozono Global Jairis",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/baloncesto-valencia-jairis-liga-femenina-endesa/"
+    },
+    {
+      "start": "2026-12-26T13:25:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "CICLOCROSS",
+      "title": "Copa del Mundo",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/ciclocross-copa-mundo-26-diciembre/"
+    },
+    {
+      "start": "2026-12-27T13:25:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "CICLOCROSS",
+      "title": "Copa del Mundo",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/ciclocross-copa-mundo-27-diciembre/"
+    },
+    {
+      "start": "2026-12-27T17:40:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "ATLETISMO",
+      "title": "XXIX San Silvestre de León",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/atletismo-san-silvestre-leon-2026/"
     }
   ]
 }
