@@ -1,43 +1,7 @@
 {
   "source": "https://www.rtve.es/play/videos/directo/deportes/",
-  "updated": "2026-12-19T13:19:56+00:00",
+  "updated": "2026-12-19T18:30:54+00:00",
   "events": [
-    {
-      "start": "2026-12-19T12:45:00+01:00",
-      "id": "6712453",
-      "live": true,
-      "account": true,
-      "category": "HOCKEY PATINES",
-      "title": "Esneca Fraga - Telecable Hockey Club",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/hockey-patines-ok-liga-iberdrola-fraga-telecable/"
-    },
-    {
-      "start": "2026-12-19T13:25:00+01:00",
-      "id": "6712402",
-      "live": true,
-      "account": true,
-      "category": "CICLOCROSS",
-      "title": "Copa del Mundo",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/ciclocross-copa-mundo-19-diciembre/"
-    },
-    {
-      "start": "2026-12-19T13:32:00+01:00",
-      "id": "6712432",
-      "live": true,
-      "account": true,
-      "category": "TENIS SILLA RUEDAS",
-      "title": "Campeonato de España",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/tenis-silla-ruedas-campeonato-espana-final-19-diciembre/"
-    },
-    {
-      "start": "2026-12-19T13:55:00+01:00",
-      "id": "1712295",
-      "live": true,
-      "account": true,
-      "title": "CICLOCROSS COPA MUNDO ELITE FEMENINO BEL",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/tdp/",
-      "category": "Teledeporte"
-    },
     {
       "start": "2026-12-19T14:10:00+01:00",
       "id": "6982891",
@@ -48,45 +12,27 @@
       "category": "Teledeporte"
     },
     {
-      "start": "2026-12-19T15:50:00+01:00",
-      "id": "6712410",
-      "live": false,
-      "account": true,
-      "category": "BALONCESTO SILLA RUEDAS",
-      "title": "UCAM Murcia - Econy Gran Canaria",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/baloncesto-silla-ruedas-superliga-bsr-19-diciembre/"
-    },
-    {
-      "start": "2026-12-19T16:55:00+01:00",
-      "id": "6712426",
-      "live": false,
-      "account": true,
-      "category": "HOCKEY HIERBA",
-      "title": "España - Alemania",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/hockey-hierba-pro-league-femenino-espana-alemania/"
-    },
-    {
-      "start": "2026-12-19T16:55:00+01:00",
-      "id": "6712453",
-      "live": false,
-      "account": true,
-      "category": "VOLEIBOL",
-      "title": "Arenal Emevé - CV Sayre CC La Ballena",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/voleibol-liga-iberdrola-emeve-sayre-19-diciembre/"
-    },
-    {
-      "start": "2026-12-19T18:00:00+01:00",
+      "start": "2026-12-19T17:59:00+01:00",
       "id": "6712402",
-      "live": false,
+      "live": true,
       "account": true,
       "category": "NATACIÓN",
       "title": "XXXVI Copa de España de Clubes División de Honor",
       "url": "https://www.rtve.es/play/videos/directo/deportes/natacion-copa-espana-clubes-vespertina-19-diciembre/"
     },
     {
-      "start": "2026-12-19T18:25:00+01:00",
+      "start": "2026-12-19T18:55:00+01:00",
+      "id": "1712295",
+      "live": true,
+      "account": true,
+      "title": "FUTBOL COPA REINA CD ARGUAL - R.MADRID",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/tdp/",
+      "category": "Teledeporte"
+    },
+    {
+      "start": "2026-12-19T18:55:00+01:00",
       "id": "6712407",
-      "live": false,
+      "live": true,
       "account": true,
       "category": "FÚTBOL",
       "title": "CD Argual - Real Madrid",
