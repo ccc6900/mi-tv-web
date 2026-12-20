@@ -1,60 +1,24 @@
 {
   "source": "https://www.rtve.es/play/videos/directo/deportes/",
-  "updated": "2026-12-20T06:30:20+00:00",
+  "updated": "2026-12-20T13:28:45+00:00",
   "events": [
-    {
-      "start": "2026-12-20T07:05:00+01:00",
-      "id": "1712295",
-      "live": true,
-      "account": true,
-      "title": "CICLOCROSS COPA MUNDO ELITE MASCULINO BE",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/tdp/",
-      "category": "Teledeporte"
-    },
-    {
-      "start": "2026-12-20T10:00:00+01:00",
-      "id": "6712402",
-      "live": false,
-      "account": true,
-      "category": "NATACIÓN",
-      "title": "XXXVI Copa de España de Clubes División de Honor",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/natacion-copa-espana-clubes-20-diciembre/"
-    },
-    {
-      "start": "2026-12-20T11:15:00+01:00",
-      "id": "6712407",
-      "live": false,
-      "account": true,
-      "category": "KÁRATE",
-      "title": "Liga Nacional masculina",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/karate-liga-nacional-masculina-19-diciembre/"
-    },
-    {
-      "start": "2026-12-20T11:40:00+01:00",
-      "id": "6712402",
-      "live": false,
-      "account": true,
-      "category": "NATACIÓN",
-      "title": "XXXVI Copa de España de Clubes División de Honor",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/natacion-copa-espana-clubes-20-diciembre/"
-    },
-    {
-      "start": "2026-12-20T12:25:00+01:00",
-      "id": "6712432",
-      "live": false,
-      "account": true,
-      "category": "CROSS",
-      "title": "Cross Internacional de Venta de Baños",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/cross-internacional-venta-banos-2026/"
-    },
     {
       "start": "2026-12-20T13:25:00+01:00",
       "id": "6712453",
-      "live": false,
+      "live": true,
       "account": true,
       "category": "CICLOCROSS",
       "title": "Copa del Mundo",
       "url": "https://www.rtve.es/play/videos/directo/deportes/ciclocross-copa-mundo-20-diciembre/"
+    },
+    {
+      "start": "2026-12-20T13:55:00+01:00",
+      "id": "1712295",
+      "live": true,
+      "account": true,
+      "title": "CICLOCROSS COPA MUNDO ELITE FEMENINO BEL",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/tdp/",
+      "category": "Teledeporte"
     },
     {
       "start": "2026-12-20T15:10:00+01:00",
