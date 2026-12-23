@@ -1,29 +1,29 @@
 {
   "source": "https://www.rtve.es/play/videos/directo/deportes/",
-  "updated": "2026-12-23T10:18:20+00:00",
+  "updated": "2026-12-23T17:55:52+00:00",
   "events": [
     {
-      "start": "2026-12-23T11:15:00+01:00",
+      "start": "2026-12-23T17:40:00+01:00",
       "id": "1712295",
       "live": true,
       "account": true,
-      "title": "BALONCESTO LIGA U22",
+      "title": "BALONCESTO CHAMPIONS LEAGUE HERZLIYA - J",
       "url": "https://www.rtve.es/play/videos/directo/deportes/tdp/",
       "category": "Teledeporte"
     },
     {
       "start": "2026-12-23T17:40:00+01:00",
       "id": "6712453",
-      "live": false,
+      "live": true,
       "account": true,
       "category": "BALONCESTO",
       "title": "BNI Penlink Herzliya - Asisa Joventut",
       "url": "https://www.rtve.es/play/videos/directo/deportes/baloncesto-herzliya-joventut-basketball-champions-league/"
     },
     {
-      "start": "2026-12-23T18:25:00+01:00",
+      "start": "2026-12-23T18:26:00+01:00",
       "id": "6712432",
-      "live": false,
+      "live": true,
       "account": true,
       "category": "BALONCESTO",
       "title": "Casademont Zaragoza - Obradoiro",
@@ -67,7 +67,7 @@
     },
     {
       "start": "2026-12-28T18:55:00+01:00",
-      "id": "",
+      "id": "6712453",
       "live": false,
       "account": true,
       "category": "VOLEIBOL",
