@@ -1,13 +1,13 @@
 {
   "source": "https://www.rtve.es/play/videos/directo/deportes/",
-  "updated": "2026-12-23T02:30:32+00:00",
+  "updated": "2026-12-23T10:18:20+00:00",
   "events": [
     {
-      "start": "2026-12-23T02:25:00+01:00",
+      "start": "2026-12-23T11:15:00+01:00",
       "id": "1712295",
       "live": true,
       "account": true,
-      "title": "HOCKEY PATINES CTO MUNDO FINAL ARGENTINA",
+      "title": "BALONCESTO LIGA U22",
       "url": "https://www.rtve.es/play/videos/directo/deportes/tdp/",
       "category": "Teledeporte"
     },
@@ -64,6 +64,96 @@
       "category": "ATLETISMO",
       "title": "XXIX San Silvestre de León",
       "url": "https://www.rtve.es/play/videos/directo/deportes/atletismo-san-silvestre-leon-2026/"
+    },
+    {
+      "start": "2026-12-28T18:55:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "VOLEIBOL",
+      "title": "CV Guaguas - Conect Balear CV Manacor",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/voleibol-guaguas-manacor-supercopa-masculina/"
+    },
+    {
+      "start": "2026-12-29T18:25:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "BALONMANO",
+      "title": "BM Elche - Costa del Sol Málaga",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/balonmano-elche-costa-sol-malaga-liga-guerreras-iberdrola/"
+    },
+    {
+      "start": "2026-12-29T18:55:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "VOLEIBOL",
+      "title": "Fundación Cajasol Andalucía - Heidelberg Volkswagen",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/voleibol-andalucia-heidelberg-supercopa-femenina/"
+    },
+    {
+      "start": "2026-12-29T19:55:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "BALONCESTO",
+      "title": "Spar Girona - Baxi Ferrol",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/baloncesto-liga-endesa-spar-girona-baxi-ferrol/"
+    },
+    {
+      "start": "2027-01-01T13:55:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "ESQUÍ",
+      "title": "Saltos de Garmisch",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/saltos-esqui-ano-nuevo-2027-garmisch-partenkirchen/"
+    },
+    {
+      "start": "2027-01-01T13:56:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "ESQUÍ",
+      "title": "Salts de Garmisch",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/salts-esqui-cap-any-2027-garmisch/"
+    },
+    {
+      "start": "2027-01-03T11:55:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "BALONMANO",
+      "title": "Elda Prestigio - C. BM. Morvedre",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/balonmano-elda-morvedre-liga-guerreras-iberdrola/"
+    },
+    {
+      "start": "2027-01-03T12:55:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "WATERPOLO",
+      "title": "España - Hungría",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/waterpolo-espana-hungria-christmas-challenge-cup/"
+    },
+    {
+      "start": "2027-01-03T13:25:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "CICLOCROSS",
+      "title": "Copa del Mundo",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/ciclocross-copa-mundo-3-enero/"
+    },
+    {
+      "start": "2027-01-03T18:25:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "BALONCESTO",
+      "title": "Movistar Estudiantes - Hozono Global Jairis",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/baloncesto-estudiantes-jairis-liga-femenina-endesa/"
     }
   ]
 }
