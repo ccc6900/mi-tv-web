@@ -1,13 +1,13 @@
 {
   "source": "https://www.rtve.es/play/videos/directo/deportes/",
-  "updated": "2026-12-24T11:37:50+00:00",
+  "updated": "2026-12-24T18:52:06+00:00",
   "events": [
     {
-      "start": "2026-12-24T12:10:00+01:00",
+      "start": "2026-12-24T19:20:00+01:00",
       "id": "1712295",
       "live": true,
       "account": true,
-      "title": "FUTBOL COPA MUNDIAL 1/8 PARAGUAY - FRANC",
+      "title": "FUTBOL COPA MUNDIAL 2ª SF ING - ARG RESU",
       "url": "https://www.rtve.es/play/videos/directo/deportes/tdp/",
       "category": "Teledeporte"
     },
@@ -21,6 +21,15 @@
       "url": "https://www.rtve.es/play/videos/directo/deportes/ciclocross-copa-mundo-26-diciembre/"
     },
     {
+      "start": "2026-12-27T10:25:00+01:00",
+      "id": "6712453",
+      "live": false,
+      "account": true,
+      "category": "FÚTBOL",
+      "title": "La Liga FC Futures",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/futbol-torneo-laliga-futures-27-diciembre/"
+    },
+    {
       "start": "2026-12-27T13:25:00+01:00",
       "id": "6712432",
       "live": false,
@@ -28,6 +37,15 @@
       "category": "CICLOCROSS",
       "title": "Copa del Mundo",
       "url": "https://www.rtve.es/play/videos/directo/deportes/ciclocross-copa-mundo-27-diciembre/"
+    },
+    {
+      "start": "2026-12-27T17:25:00+01:00",
+      "id": "6712453",
+      "live": false,
+      "account": true,
+      "category": "FÚTBOL",
+      "title": "La Liga FC Futures",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/futbol-torneo-laliga-fc-futures-27-diciembre/"
     },
     {
       "start": "2026-12-27T17:40:00+01:00",
@@ -39,6 +57,15 @@
       "url": "https://www.rtve.es/play/videos/directo/deportes/atletismo-san-silvestre-leon-2026/"
     },
     {
+      "start": "2026-12-28T18:25:00+01:00",
+      "id": "6712432",
+      "live": false,
+      "account": true,
+      "category": "FÚTBOL",
+      "title": "La Liga FC Futures",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/futbol-torneo-laliga-futures-28-diciembre-cuartos/"
+    },
+    {
       "start": "2026-12-28T18:55:00+01:00",
       "id": "6712453",
       "live": false,
@@ -46,6 +73,15 @@
       "category": "VOLEIBOL",
       "title": "CV Guaguas - Conect Balear CV Manacor",
       "url": "https://www.rtve.es/play/videos/directo/deportes/voleibol-guaguas-manacor-supercopa-masculina/"
+    },
+    {
+      "start": "2026-12-29T11:55:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "FÚTBOL",
+      "title": "La Liga FC Futures",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/futbol-torneo-laliga-futures-29-diciembre-semifinales/"
     },
     {
       "start": "2026-12-29T18:25:00+01:00",
@@ -64,6 +100,15 @@
       "category": "VOLEIBOL",
       "title": "Fundación Cajasol Andalucía - Heidelberg Volkswagen",
       "url": "https://www.rtve.es/play/videos/directo/deportes/voleibol-andalucia-heidelberg-supercopa-femenina/"
+    },
+    {
+      "start": "2026-12-29T19:25:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "FÚTBOL",
+      "title": "La Liga FC Futures",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/futbol-torneo-laliga-futures-29-diciembre-tercer-puesto-final/"
     },
     {
       "start": "2026-12-29T19:55:00+01:00",
@@ -172,6 +217,15 @@
       "category": "BALONMANO",
       "title": "Egipto - Argentina",
       "url": "https://www.rtve.es/play/videos/directo/deportes/balonmano-egipto-argentina-torneo-internacional-masculino/"
+    },
+    {
+      "start": "2027-01-06T20:00:00+01:00",
+      "id": "",
+      "live": false,
+      "account": true,
+      "category": "FÚTBOL",
+      "title": "Europa- Real Madrid",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/futbol-europa-real-madrid-copa-rey/"
     },
     {
       "start": "2027-01-07T16:55:00+01:00",
@@ -287,7 +341,7 @@
       "live": false,
       "account": true,
       "category": "FÚTBOL",
-      "title": "Madrid CFf - Real Sociedad",
+      "title": "Madrid CFF - Real Sociedad",
       "url": "https://www.rtve.es/play/videos/directo/deportes/futbol-madrid-real-sociedad-liga-f-moeve/"
     },
     {
@@ -296,8 +350,8 @@
       "live": false,
       "account": true,
       "category": "BALONCESTO",
-      "title": "Celta Femxa Zorka - Innova TSN Leganés",
-      "url": "https://www.rtve.es/play/videos/directo/deportes/baloncesto-celta-leganes-liga-femenina-endesa/"
+      "title": "Azulmarino Mallorca - Baxi Ferrol",
+      "url": "https://www.rtve.es/play/videos/directo/deportes/baloncesto-azulmarino-mallorca-baxi-ferrol-liga-femenina-endesa/"
     },
     {
       "start": "2027-01-09T18:25:00+01:00",
