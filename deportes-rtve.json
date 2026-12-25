@@ -1,13 +1,13 @@
 {
   "source": "https://www.rtve.es/play/videos/directo/deportes/",
-  "updated": "2026-12-25T06:18:14+00:00",
+  "updated": "2026-12-25T14:50:38+00:00",
   "events": [
     {
-      "start": "2026-12-25T06:45:00+01:00",
+      "start": "2026-12-25T15:30:00+01:00",
       "id": "1712295",
       "live": true,
       "account": true,
-      "title": "JJOO INVIERNO SNOWBOARD HALFPIPE FEMENIN",
+      "title": "FUTBOL COPA MUNDIAL FIFA GOLES 1/16 FINA",
       "url": "https://www.rtve.es/play/videos/directo/deportes/tdp/",
       "category": "Teledeporte"
     },
